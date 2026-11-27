@@ -765,20 +765,12 @@ html.xudw-page-maximized body {
   grid-column: 3;
   grid-row: 1;
 }
-/* a low board: the toolbar in two columns, so that it is not cut off */
-.xudw-board {
-  container-type: size;
+/* the toolbar in three columns (wish of the client) */
+.xudw-board .excalidraw .App-toolbar > .Stack_horizontal {
+  grid-template-columns: repeat(3, auto);
 }
-@container (max-height: 640px) {
-  .xudw-board .excalidraw .App-toolbar > .Stack_horizontal {
-    grid-template-columns: repeat(2, auto);
-  }
-  .xudw-board .excalidraw .App-toolbar__divider {
-    display: none;
-  }
-  .xudw-board .excalidraw .App-menu_top .App-menu__left {
-    margin-left: 6.25rem;
-  }
+.xudw-board .excalidraw .App-toolbar__divider {
+  display: none;
 }
 .xudw-board .excalidraw .App-toolbar-container,
 .xudw-board .excalidraw .App-toolbar > .Stack_horizontal {
@@ -801,8 +793,8 @@ html.xudw-page-maximized body {
   right: auto;
 }
 /* properties panel: to the right of the toolbar */
-.xudw-board .excalidraw .App-menu__left {
-  margin-left: 4rem;
+.xudw-board .excalidraw .App-menu_top .App-menu__left {
+  margin-left: 8.5rem;
 }
 /* zoom, undo/redo and help: on top in the middle, where the toolbar was */
 .xudw-board .excalidraw .layer-ui__wrapper__footer.App-menu_bottom {
